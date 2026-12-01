@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Le démarreur : une petite application console compilée en Native AOT
+       (pas besoin d'installer .NET sur l'ordinateur du joueur, quelques Mo seulement).
+       Windows, Linux et macOS. Native AOT se compile sur le système visé : c'est ce que fait le workflow GitHub. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Felix.Bootstrap</RootNamespace>
+    <AssemblyName>FelixBootstrap</AssemblyName>
+    <!-- Numéro de version : fixé automatiquement par la compilation GitHub (-p:Version=1.0.NN).
+         « 0.0.0 » = lancé depuis le code source. -->
+    <Version>0.0.0</Version>
+    <PublishAot>true</PublishAot>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <StripSymbols>true</StripSymbols>
+    <Company>Felix-Mcorg</Company>
+    <Product>Felix Launcher</Product>
+    <Copyright>Copyright (c) 2026 Felix-Mcorg</Copyright>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+    <Description>Démarreur de Felix Launcher : installe, met à jour et lance le launcher</Description>
+    <AssemblyTitle>Felix Launcher - démarreur</AssemblyTitle>
+  </PropertyGroup>
+</Project>
